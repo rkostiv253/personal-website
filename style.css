@@ -2,15 +2,18 @@ html,
 body {
   margin: 0;
   padding: 0;
-  color: black;
 }
 
 body {
   font-family: 'Open Sans', sans-serif;
   font-size: 22px;
-  color: orange;
+  color: black;
   background-color: #F5E6C8;
   text-align: center;
+}
+
+main {
+  padding-top: 60px;
 }
 
 header {
@@ -22,6 +25,7 @@ header {
   top: 0;
   z-index: 1;
   padding-right: 30px;
+  background-color: white
 }
 
 header nav {
@@ -30,6 +34,15 @@ header nav {
   align-items: center;
   height: 100%;
   padding: 0 20px;
+}
+
+section {
+  text-align: left;
+}
+
+img {
+  max-width: 150px;
+  height: auto;
 }
 
 .nav {
@@ -51,4 +64,28 @@ header nav {
 .social {
   display: flex;
   gap: 15px;
+}
+
+.social img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.social img:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+#about .about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+#about img {
+  width: 180px;
+  height: auto;
+  border-radius: 12px;
 }

@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  >
   <link href="./style.css" rel="stylesheet">
   <title>Roman Kostiv</title>
 </head>
 
-<header>
-  <nav>
+<body>
+  <header>
+    <nav>
       <ul class="nav">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -19,19 +22,118 @@
         <li><a href="#contacts">Contacts</a></li>
       </ul>
 
-    <div class="social">
-      <a href="https://github.com/rkostiv253" target="_blank">
-        <img src="./icons8-github-50.png" alt="github logo">
-      </a>
-      <a href="https://www.linkedin.com/in/roman-kostiv-446580122/" target="_blank">
-        <img src="./icons8-linkedin-48.png" alt="linkedin logo">
-      </a>
-    </div>
-  </nav>
-</header>
+      <div class="social">
+        <a href="https://t.me/rkostiv" target="_blank" rel="noopener noreferrer">
+          <img src="./telegram.png" alt="telegram logo">
+        </a>
+        <a href="https://github.com/rkostiv253" target="_blank" rel="noopener noreferrer">
+          <img src="./github.png" alt="github logo">
+        </a>
+        <a href="https://www.linkedin.com/in/roman-kostiv-446580122/" target="_blank" rel="noopener noreferrer">
+          <img src="./linkedin.png" alt="linkedin logo">
+        </a>
+      </div>
+    </nav>
+  </header>
 
-<body>
-  
+  <main>
+    <section id="home">
+      <h1>Roman Kostiv</h1>
+      <p>Full-stack Developer</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <p>
+          Hi, my name is Roman and I am a full-stack developer. My main specialization
+          is back-end development supported by front-end knowledge. I build applications
+          using Python for back-end and JavaScript for front-end development.
+          I would be glad to help you with your project and implement solutions that meet
+          real business requirements.
+        </p>
+        <img src="./Profile photo.png" alt="Profile photo of Roman Kostiv">
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <h3>Back-end</h3>
+      <ul>
+        <li>Languages: Python</li>
+        <li>Frameworks: Django, DRF, FastAPI</li>
+      </ul>
+
+      <h3>Front-end</h3>
+      <ul>
+        <li>Markup languages: HTML, CSS</li>
+        <li>Languages: JavaScript</li>
+        <li>Frameworks: React</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+
+      <article>
+        <h3>Movie Theater API</h3>
+        <p>FastAPI, SQLAlchemy, PostgreSQL, Docker</p>
+        <p>Backend API for movies, ratings, comments, and favorites.</p>
+        <p>
+          GitHub:
+          <a href="https://github.com/rkostiv253/movietheater" target="_blank" rel="noopener noreferrer">
+            movietheater
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Django REST Airport System</h3>
+        <p>Django, Django REST Framework, SQLite, PostgreSQL, Docker</p>
+        <p>REST API for airport management domain, including flights, orders, and related entities.</p>
+        <p>
+          GitHub:
+          <a href="https://github.com/rkostiv253/DjangoRestAirport" target="_blank" rel="noopener noreferrer">
+            DjangoRestAirport
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <h3>TaskToDo Task Manager</h3>
+        <p>Django, SQLite, PostgreSQL</p>
+        <p>Task creation and assignment app with a Django front end.</p>
+        <p>
+          GitHub:
+          <a href="https://github.com/rkostiv253/tasktodo-task-manager" target="_blank" rel="noopener noreferrer">
+            tasktodo-task-manager
+          </a>
+        </p>
+      </article>
+    </section>
+
+    <section id="contacts">
+      <h2>My Contacts</h2>
+      <p>Email: rkostiv@gmail.com</p>
+      <p>Telegram: 
+        <a href="https://t.me/rkostiv" target="_blank" rel="noopener noreferrer">
+          rkostiv
+        </a>
+      </p>
+      <p>
+        GitHub:
+        <a href="https://github.com/rkostiv253" target="_blank" rel="noopener noreferrer">
+          github.com/rkostiv253
+        </a> 
+      </p>
+      <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/roman-kostiv-446580122/" target="_blank" rel="noopener noreferrer">
+          linkedin.com/in/roman-kostiv-446580122
+        </a>
+      </p>
+    </section>
+  </main>
 </body>
-
 </html>
