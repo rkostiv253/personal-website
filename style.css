@@ -17,9 +17,9 @@ body {
 
 main {
   color: black;
-  padding-top: 90px;
-  padding-left: 30px;
-  padding-right: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 100px 20px 40px;
 }
 
 header {
@@ -126,8 +126,7 @@ ul {
   }
 
   main {
-    padding-left: 15px;
-    padding-right: 15px;
+    padding: 80px 15px 30px;
   }
 
   header {
