@@ -24,36 +24,39 @@
 
       <div class="social">
         <a href="https://t.me/rkostiv" target="_blank" rel="noopener noreferrer">
-          <img src="./telegram.png" alt="telegram logo">
+          <img src="./telegram.png" class="telegram-icon" alt="telegram logo">
         </a>
         <a href="https://github.com/rkostiv253" target="_blank" rel="noopener noreferrer">
-          <img src="./github.png" alt="github logo">
+          <img src="./github.png" class="github-icon" alt="github logo">
         </a>
         <a href="https://www.linkedin.com/in/roman-kostiv-446580122/" target="_blank" rel="noopener noreferrer">
-          <img src="./linkedin.png" alt="linkedin logo">
+          <img src="./linkedin.png" class="linkedin-icon"alt="linkedin logo">
         </a>
+        <button id="theme-toggle">🌙</button>
       </div>
     </nav>
   </header>
 
   <main>
     <section id="home">
-      <h1>Roman Kostiv</h1>
-      <img src="./Profile photo.png" alt="Profile photo of Roman Kostiv">
-      <p>Full-stack Developer</p>
+      <div class="home-content">
+        <div class="home-text">
+          <h1>Roman Kostiv</h1>
+          <p>Full-stack Developer</p>
+        </div>
+        <img src="./Profile photo.png" alt="Profile photo of Roman Kostiv">
+      </div>
     </section>
 
     <section id="about">
       <h2>About Me</h2>
-      <div class="about-content">
-        <p>
-          Hi, my name is Roman and I am a full-stack developer. My main specialization
-          is back-end development supported by front-end knowledge. I build applications
-          using Python for back-end and JavaScript for front-end development.
-          I would be glad to help you with your project and implement solutions that meet
-          real business requirements.
-        </p>
-      </div>
+      <p>
+        Hi, my name is Roman and I am a full-stack developer. My main specialization
+        is back-end development supported by front-end knowledge. I build applications
+        using Python for back-end and JavaScript for front-end development.
+        I would be glad to help you with your project and implement solutions that meet
+        real business requirements.
+      </p>
     </section>
 
     <section id="skills">
@@ -63,6 +66,7 @@
       <ul>
         <li>Languages: Python</li>
         <li>Frameworks: Django, DRF, FastAPI</li>
+        <li>Databases: SQLite, PostgreSQL </li>
       </ul>
 
       <h3>Front-end</h3>
@@ -115,7 +119,10 @@
 
     <section id="contacts">
       <h2>My Contacts</h2>
-      <p>Email: rkostiv@gmail.com</p>
+      <p>Email: 
+        <span id="email">rkostiv@gmail.com</span>
+        <button id="copy-btn">Copy</button>
+      </p>
       <p>Telegram: 
         <a href="https://t.me/rkostiv" target="_blank" rel="noopener noreferrer">
           rkostiv
@@ -135,5 +142,6 @@
       </p>
     </section>
   </main>
+  <script src="./script.js"></script>
 </body>
 </html>
